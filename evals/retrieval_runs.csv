@@ -1,0 +1,2 @@
+Time,What changed,Questions,hit@1,recall@3,recall (all sent),MRR
+2026-12-24 11:46,baseline,87,0.77,0.92,1.0,0.86

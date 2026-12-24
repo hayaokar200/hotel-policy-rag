@@ -1,0 +1,4 @@
+Time,What changed,Questions,Accuracy,Completeness,Relevance,Honest I don't know
+2026-12-24 11:54,baseline,100,4.63,4.72,4.66,12 of 13
+2026-12-24 12:15,strict prompt,100,4.72,4.72,4.68,13 of 13
+2026-12-24 13:02,citations,100,4.75,4.72,4.83,13 of 13

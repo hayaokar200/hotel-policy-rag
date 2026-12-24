@@ -6,8 +6,15 @@ readme = "README.md"
 authors = [
     { name = "Haya", email = "hayaokar20@hotmail.com" }
 ]
-requires-python = ">=3.12"
-dependencies = []
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "gradio>=6.34.0",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 hotel-policy-rag = "hotel_policy_rag:main"
@@ -15,3 +22,17 @@ hotel-policy-rag = "hotel_policy_rag:main"
 [build-system]
 requires = ["uv_build>=0.13.8,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+constraint-dependencies = [
+    "bcrypt<5.1; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
